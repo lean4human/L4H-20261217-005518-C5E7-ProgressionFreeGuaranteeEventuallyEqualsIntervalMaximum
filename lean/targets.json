@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005518-C5E7-ProgressionFreeGuaranteeEventuallyEqualsIntervalMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8fc98f6984e9408bc8582629fdadd2baccd0dd1d38b00ae1b0d8d63771457c29",
+      "source": {
+        "revision": "299e5894d76fd1679570674ca3924829a885c34f",
+        "path": "README.md",
+        "sha256": "010d28d7956af2d35ef662d40a8b53a5815543f9a215e03c6808480d9a2d6e23",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 7, printed page 109 (PDF page 21), “Perhaps for large” at the end of the first mathematical paragraph and the restatement in the next paragraph.",
+        "prior_credit": "James Riddell introduced the worst-case extremal function. Erdős discussed eventual equality for length three in 1973 and posed the comparison for general fixed length in 1980."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $N$ be a positive integer and $k\\ge 3$ an integer. A nontrivial $k$-term arithmetic progression has the form $a,a+d,\\ldots,a+(k-1)d$ with integers $a$ and $d>0$. Let $R_k(N)$ be the maximum size of a subset of $\\{1,\\ldots,N\\}$ containing no such progression. Let $G_k(N)$ be the largest integer $m$ such that every set of $N$ distinct integers contains a subset of size at least $m$ with no such progression.\n\nFor every fixed integer $k\\ge 3$, is there a threshold $N_0$ such that the guarantee equals the interval maximum for all $N\\ge N_0$?\n\n$$G_k(N)=R_k(N)$$",
+          "title": "Erdős’s eventual equality conjecture for progression-free extremal sizes",
+          "value": "The conjecture asks whether the interval itself attains the worst-case extremum at all sufficiently large sizes for each length."
+        },
+        "zh": {
+          "statement": "设 $N$ 为正整数，$k\\ge 3$ 为整数。非平凡的 $k$ 项等差数列形如 $a,a+d,\\ldots,a+(k-1)d$，其中 $a$ 和 $d$ 为整数且 $d>0$。令 $R_k(N)$ 为 $\\{1,\\ldots,N\\}$ 中不含这类数列的子集的最大基数。令 $G_k(N)$ 为能够对所有 $N$ 元整数集保证的最大基数 $m$，即每个这样的集合都含有一个基数至少为 $m$ 且不含这类数列的子集。\n\n对每个固定的整数 $k\\ge 3$，是否存在阈值 $N_0$，使所有 $N\\ge N_0$ 的普遍保证基数都等于区间最大基数？\n\n$$G_k(N)=R_k(N)$$",
+          "title": "埃尔德什关于无等差数列子集两种极值最终相等的猜想",
+          "value": "这个猜想检验对每个长度，初始整数区间是否在所有充分大的规模上都达到最坏情形的极值。"
+        }
+      }
+    }
+  }
 }
